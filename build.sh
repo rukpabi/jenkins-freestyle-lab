@@ -13,6 +13,8 @@ echo "Creating build artifact..."
 
 echo "This build was triggered by a GitHub code change!"
 
+echo "changes made here are not necessary"
+
 mkdir -p dist
 
 echo "Build completed successfully!" > dist/build-result.txt
