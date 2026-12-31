@@ -43,6 +43,7 @@ pipeline {
         }
 
         success {
+            echo 'clean up done perfectly'
             echo 'Pipeline as Code is working!'
         }
 
