@@ -15,7 +15,7 @@ echo "This build was triggered by a GitHub code change!"
 
 echo "changes made here are not necessary"
 
-echo "i get the point now"
+echo "i dont get again oh"
 
 mkdir -p dist
 
