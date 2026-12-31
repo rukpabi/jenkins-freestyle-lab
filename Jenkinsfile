@@ -43,7 +43,7 @@ pipeline {
         }
 
         success {
-            echo 'Pipeline completed successfully!'
+            echo 'Pipeline as Code is working!'
         }
 
         failure {
