@@ -62,7 +62,7 @@ pipeline {
 
                 sh 'test -f dist/build-result.txt'
 
-                echo 'Tests passed!'
+                echo 'WE NEED TO CHECK THIS PASS STATEMENT!'
             }
         }
 
